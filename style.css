@@ -107,3 +107,4 @@ html.vplayer-open .to-top{visibility:hidden}
   .hero .stat__label,.hero .stat__val{font-size:12px}
   .hero .bgmode__note span{font-size:18px}
 }
+.more__fn:has(+ .spec-disc){margin-bottom:6px}.more__fn.spec-disc{margin-top:0}.footer__legal .spec-disc--footer{margin-top:8px;font-size:14px;line-height:1.35;color:#fff;opacity:.5}
