@@ -27,10 +27,21 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#2F6E40">
-<link rel="stylesheet" href="style.css?v=20261208171500">
+<link rel="stylesheet" href="style.css?v=20261209190000">
+<script>(function(){var k="fbx_spec_ok",ok=false;try{ok=/(?:^|; )fbx_spec_ok=1/.test(document.cookie)||sessionStorage.getItem(k)==="1"}catch(e){try{ok=/(?:^|; )fbx_spec_ok=1/.test(document.cookie)}catch(e2){}}if(!ok)document.documentElement.classList.add("spec-gate-on");})();</script>
 <script>(function(){var r=document.documentElement;var s=function(){var w=r.clientWidth||window.innerWidth;r.style.setProperty("--pz",w>=1000?Math.min(w,2560)/1890:1);};s();window.addEventListener("resize",s);})();</script>
 </head>
 <body>
+<div class="spec-gate" id="specGate" role="dialog" aria-modal="true" aria-labelledby="specGateTitle" aria-describedby="specGateText">
+  <div class="spec-gate__box">
+    <h2 class="spec-gate__title" id="specGateTitle">ПРЕДУПРЕЖДЕНИЕ!</h2>
+    <p class="spec-gate__text" id="specGateText"><b>Информация в&nbsp;данном разделе предназначена исключительно для&nbsp;специалистов здравоохранения.</b><br>Научно-информационный материал содержит обзор открытых публикаций по&nbsp;изучению свойств отдельных пищевых нутриентов и&nbsp;фармакологических субстанций. Не&nbsp;является рекламой, инструкцией по&nbsp;применению или рекомендацией к&nbsp;использованию БАД к&nbsp;пище или лекарственных средств.</p>
+    <div class="spec-gate__actions">
+      <button type="button" class="spec-gate__btn spec-gate__btn--yes" data-spec-gate="yes">Я подтверждаю, что являюсь специалистом здравоохранения</button>
+      <a class="spec-gate__btn spec-gate__btn--no" href="index.html">Я не являюсь специалистом здравоохранения</a>
+    </div>
+  </div>
+</div>
 <div class="wrap page-head spec-top">
   <div class="spec-hero">
       <header class="topbar">
@@ -257,6 +268,6 @@
   </div>
 </div>
 <script src="blog-data.js?v=202610291720"></script>
-<script src="scripts.js?v=20261204155200"></script>
+<script src="scripts.js?v=20261209190000"></script>
 </body>
 </html>

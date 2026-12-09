@@ -108,3 +108,25 @@ html.vplayer-open .to-top{visibility:hidden}
   .hero .bgmode__note span{font-size:18px}
 }
 .more__fn:has(+ .spec-disc){margin-bottom:6px}.more__fn.spec-disc{margin-top:0}.more__fn.spec-disc{max-width:none}.footer__legal .spec-disc--footer{margin-top:8px;font-size:14px;line-height:1.35;color:#fff;opacity:.5}
+.spec-gate{display:none}
+html.spec-gate-on,html.spec-gate-on body{overflow:hidden}
+html.spec-gate-on .spec-gate{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;overflow:auto;background:rgba(249,249,248,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.spec-gate__box{box-sizing:border-box;width:100%;max-width:720px;margin:auto;padding:40px 44px 44px;border-radius:var(--r-block);background:var(--white);box-shadow:0 20px 60px #0000002e;text-align:center;font-family:var(--f-text);color:var(--ink)}
+.spec-gate__title{margin:0 0 20px;font-family:var(--f-head);font-weight:600;font-size:32px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:var(--green-deep)}
+.spec-gate__text{margin:0 0 32px;font-size:16px;line-height:1.5;color:var(--black)}
+.spec-gate__text b{font-weight:700;color:var(--ink)}
+.spec-gate__actions{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.spec-gate__btn{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:76px;padding:14px 22px;border-radius:var(--r-card);font-family:var(--f-text);font-weight:600;font-size:16px;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.spec-gate__btn--yes{background:var(--orange);color:var(--ink)}
+.spec-gate__btn--yes:hover{background:var(--orange-hover)}
+.spec-gate__btn--no{background:transparent;box-shadow:inset 0 0 0 1.5px var(--green-deep);color:var(--green-deep)}
+.spec-gate__btn--no:hover{background:var(--green-tint)}
+.spec-gate__btn:focus,.spec-gate__btn:focus-visible{outline:0}.spec-gate.is-kb .spec-gate__btn:focus-visible{outline:3px solid var(--green-deep);outline-offset:3px}
+@media(max-width:640px){
+  html.spec-gate-on .spec-gate{padding:14px}
+  .spec-gate__box{padding:28px 20px 24px;border-radius:20px}
+  .spec-gate__title{font-size:26px;margin-bottom:14px}
+  .spec-gate__text{font-size:14px;margin-bottom:22px}
+  .spec-gate__actions{grid-template-columns:1fr;gap:12px}
+  .spec-gate__btn{min-height:60px;padding:12px 16px;font-size:15px}
+}

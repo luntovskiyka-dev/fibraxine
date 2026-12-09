@@ -46,3 +46,11 @@ box.querySelector(".cookie-banner__close").addEventListener("click",hide);
 box.querySelector(".cookie-banner__accept").addEventListener("click",hide);
 window.addEventListener("resize",sync);
 })();
+(function(){"use strict";var g=document.getElementById("specGate");if(!g)return;var root=document.documentElement,k="fbx_spec_ok";
+var yes=g.querySelector("[data-spec-gate=yes]"),no=g.querySelector(".spec-gate__btn--no");
+var remember=function(){try{var d=location.pathname.replace(/[^\/]*$/,"")||"/";document.cookie=k+"=1; path="+d+"; SameSite=Lax"}catch(e){}try{sessionStorage.setItem(k,"1")}catch(e){}};
+var open=function(){return root.classList.contains("spec-gate-on")};
+if(open()&&yes){try{yes.focus({preventScroll:!0})}catch(e){yes.focus()}}
+if(yes)yes.addEventListener("click",function(){remember();root.classList.remove("spec-gate-on")});
+document.addEventListener("keydown",function(e){if(!open())return;if(e.key==="Escape"){e.stopPropagation();e.preventDefault();return}if(e.key==="Tab"&&yes&&no){g.classList.add("is-kb");var a=document.activeElement;if(!g.contains(a)){e.preventDefault();yes.focus();return}if(e.shiftKey&&a===yes){e.preventDefault();no.focus()}else if(!e.shiftKey&&a===no){e.preventDefault();yes.focus()}}},!0);
+})();
