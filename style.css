@@ -117,10 +117,10 @@ html.spec-gate-on .spec-gate{position:fixed;inset:0;z-index:1000;display:flex;al
 .spec-gate__text b{font-weight:700;color:var(--ink)}
 .spec-gate__actions{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .spec-gate__btn{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:76px;padding:14px 22px;border-radius:var(--r-card);font-family:var(--f-text);font-weight:600;font-size:16px;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
-.spec-gate__btn--yes{background:var(--orange);color:var(--ink)}
-.spec-gate__btn--yes:hover{background:var(--orange-hover)}
-.spec-gate__btn--no{background:transparent;box-shadow:inset 0 0 0 1.5px var(--green-deep);color:var(--green-deep)}
-.spec-gate__btn--no:hover{background:var(--green-tint)}
+.spec-gate__btn--yes{background:var(--green-deep);color:#fff}
+.spec-gate__btn--yes:hover{background:#285e37}
+.spec-gate__btn--no{background:var(--orange);color:var(--ink)}
+.spec-gate__btn--no:hover{background:var(--orange-hover)}
 .spec-gate__btn:focus,.spec-gate__btn:focus-visible{outline:0}.spec-gate.is-kb .spec-gate__btn:focus-visible{outline:3px solid var(--green-deep);outline-offset:3px}
 @media(max-width:640px){
   html.spec-gate-on .spec-gate{padding:14px}
